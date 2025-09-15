@@ -1,0 +1,30 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: cursive;
+    font-size: 2em;
+}
+#count {
+    display: block;
+    text-align: center;
+    font-size: 3em;
+    font-family:cursive;
+    color: aqua;
+}
+#buttonContainer {
+    text-align: center;
+}
+.button {
+    padding: 10px 20px;
+    font-size: 1.05em;
+    font-family: cursive;
+    color: white;
+    background-color: rgb(104, 136, 255);
+    border-radius: 10px;
+    border-color: rgb(0, 0, 0);
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.button:hover{
+    background-color: rgb(0, 85, 254);
+}
